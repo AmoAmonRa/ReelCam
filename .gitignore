@@ -1,0 +1,6 @@
+__pycache__/
+tests/node_modules/
+tests/*.log
+host/host.json
+host/launch.cmd
+

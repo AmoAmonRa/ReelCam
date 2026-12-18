@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>ReelCam</title>
+    <link rel="stylesheet" href="popup.css" />
+    <script defer src="popup.js"></script>
+  </head>
+  <body>
+    <header>
+      <svg viewBox="0 0 32 32" width="34" aria-hidden="true">
+        <rect width="32" height="32" rx="10" fill="#c6fa7c" />
+        <path d="M7 10h12v12H7zM20 14l6-4v12l-6-4" fill="#172017" />
+      </svg>
+      <strong>ReelCam</strong><span id="status" role="status">Connecting</span>
+    </header>
+    <main>
+      <h2>Video source</h2>
+      <div class="grid">
+        <button id="file">File or image</button
+        ><button id="link">Video URL</button>
+        <button data-share="tab">This tab</button
+        ><button data-share="window">Window</button>
+        <button data-share="screen">Entire screen</button>
+      </div>
+      <form hidden>
+        <input
+          type="url"
+          placeholder="https://…/clip.mp4"
+          aria-label="Direct video URL"
+          required
+        /><button>Load</button>
+      </form>
+      <section>
+        <div id="source">Choose a source</div>
+        <div class="controls">
+          <button id="play">▶ Play</button><button id="pause">Ⅱ Pause</button
+          ><button id="stop">■ Stop</button>
+          <label><input type="checkbox" id="loop" /> Loop</label>
+        </div>
+      </section>
+      <h2>Fallback media</h2>
+      <div class="row">
+        <span id="fallback">Black screen</span
+        ><button id="pick">Choose file</button>
+      </div>
+      <p>Shown on stop or disconnect. Fallback videos repeat.</p>
+      <div id="error" role="alert"></div>
+    </main>
+    <footer>Camera · ReelCam <span>Video only</span></footer>
+  </body>
+</html>

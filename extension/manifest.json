@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "minimum_chrome_version": "116",
+  "name": "ReelCam",
+  "version": "1.0.0",
+  "description": "Choose a video, image, tab, window or display for your Windows webcam.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp0cJEeROzbR0SEUM/PUHjLWWKJtgwwunvN61Yw3HGwJbhAQVePff88Pqks/fUAtFjsCi3pUk8FYBir9W2JLVRS/cwDKxc04n5NGYgMIB31vBH1u6m6BPB9Z+JQ+km3hc+dhFrL6h/VicLhTOGFXPravbRSoUArZ3hLyLnxudw6bg7zq5gLtC52L4RuA2CNy+e58paQw/UU4IIsn5AlNSX9zpnugPiGxKYBAL/7GWbGKigRBVTaaPz3H2BU+O6tvcYsbW5sZW9UleDkqhSg/y4o892MNf7uVt9ZxPOBO7RAIkSxuIBqZ6YrmqSnk3niD/N99my/iGUQ0vwX8o7TcyTwIDAQAB",
+  "permissions": [
+    "nativeMessaging",
+    "offscreen",
+    "tabCapture",
+    "desktopCapture",
+    "webNavigation",
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  }
+}
