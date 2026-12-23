@@ -1,6 +1,6 @@
 # ReelCam — Virtual Webcam for Chrome
 
-Choose what you share from the Chrome toolbar while keeping your physical webcam off. ReelCam turns a video, still image, browser tab, window or entire screen into a camera feed on Windows 11. You can use it to demonstrate age checks that don’t require you to share your face with a private company. Your microphone settings stay untouched.
+Choose what you share from the Chrome toolbar while keeping your physical webcam off. ReelCam turns a video, still image, browser tab, window or entire screen into a camera feed on Windows 11. You can use it to circumvent age verification that requires you to share your face with a private company. Your microphone settings stay untouched.
 
 ## What you can do
 
